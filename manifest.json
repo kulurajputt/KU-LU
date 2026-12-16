@@ -1,0 +1,10 @@
+{
+  "name": "KULU Study Command Centre",
+  "short_name": "KULU",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101b2c",
+  "description": "Personal government exam preparation and study tracker",
+  "icons": []
+}
