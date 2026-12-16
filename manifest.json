@@ -1,10 +1,23 @@
 {
   "name": "KULU Study Command Centre",
   "short_name": "KULU",
+  "description": "Discipline Today, Authority Tomorrow. Personal government exam preparation and study tracker.",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#0b1220",
   "theme_color": "#101b2c",
-  "description": "Personal government exam preparation and study tracker",
-  "icons": []
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
